@@ -1,0 +1,11 @@
+.git
+.vscode
+target
+**/target
+docs
+api.md
+README.md
+docker-compose.yml
+db-password.txt
+.env
+*.log
