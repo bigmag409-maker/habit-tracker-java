@@ -53,7 +53,7 @@ Gateway, Profiles, Habits и Activity — отдельные контейнер�
 
 Для установки Docker в WSL используйте `./docs/check-api.ps1 -Recreate -WslDistro HabitTrackerDocker`. Скрипт использует локальный адрес сайта и выводит ответы API и строки журнала Activity.
 
-[Вывод Docker Compose и curl](docs/verification.md) и [скриншот сайта](docs/site.png).
+[Скриншоты для защиты](docs/screenshots/README.md) показывают запуск Docker Compose, запросы API, сохранение данных после пересоздания контейнеров и работу сайта в браузере. [Текстовый вывод Docker Compose и curl](docs/verification.md) доступен отдельно.
 
 ## Этапы
 

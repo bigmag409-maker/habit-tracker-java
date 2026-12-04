@@ -2,6 +2,8 @@
 
 Ниже фрагменты вывода команд из проверок проекта в Docker Engine с Compose на Windows через WSL.
 
+[Снимки окон во время проверки проекта](screenshots/README.md).
+
 ## Запуск одного контейнера и учебного Compose
 
 Для команд `docker build`, `docker run`, `docker ps`, `docker logs` и `docker compose up --build` использован код веток `lab/docker` и `lab/compose`. В первом контейнере список привычек пуст, во втором POST и GET работают с PostgreSQL.
